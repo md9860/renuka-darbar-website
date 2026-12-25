@@ -2367,7 +2367,58 @@ section[id], article[id]{scroll-margin-top:82px;}
  #upcoming-events .rd-navratri-detail{padding:10px 11px!important}
 }
 </style>
+<style id="home-main-image-size-fix">
+/* Prevent any horizontal scrollbar */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
 
+*, *::before, *::after {
+  box-sizing: border-box !important;
+}
+
+/* Container stretches full width and grows naturally to fit the whole image */
+#home.home-main-image {
+  position: relative !important;
+  left: 0 !important;
+  right: 0 !important;
+  transform: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background-color: #3b0809 !important;
+  display: block !important;
+  line-height: 0 !important; /* removes any thin gap under the image */
+}
+
+/* Show 100% of the image with zero cropping and exact proportions */
+#home.home-main-image .home-main-background {
+  position: static !important;
+  transform: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  display: block !important;
+}
+</style>
+  }
+}
+</style>
 </head>
 <body>
 <div aria-hidden="true" class="scroll-progress"><span id="scrollProgress"></span></div>
